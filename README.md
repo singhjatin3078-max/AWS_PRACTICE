@@ -4,8 +4,7 @@ Backend mein Python List ka use kiya hai, jisme frontend se receive hone wale na
 Humein is application ko AWS EC2 ke ek single instance par deploy karna hai.
 Docker frontend backend ki alg files bna and dockercompowse.yaml alg se bana 
 
-NOTE : 5000 Backend port and /5000/names for names in backend
-     : 3000 FRontend port
+NOTE : 5000 Backend port and /5000/names for names in backend and  3000 FRontend port
 
 
 STEPS :
